@@ -1,0 +1,5 @@
+# notrack-webapi-client
+
+No external dependencies (stdlib only).
+
+- Python 3.10+
